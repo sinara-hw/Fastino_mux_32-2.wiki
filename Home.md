@@ -10,3 +10,4 @@ Features:
 - onboard LEDs for quick inspection
 
 
+![](https://user-images.githubusercontent.com/4325054/261846920-fe4dfba0-deba-4ed0-b27f-8d6e21410b01.png)
