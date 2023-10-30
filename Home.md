@@ -11,4 +11,4 @@ Features:
 - fully differential configuration 
 
 
-![](https://user-images.githubusercontent.com/4325054/261846920-fe4dfba0-deba-4ed0-b27f-8d6e21410b01.png)
+![](https://user-images.githubusercontent.com/4325054/279085685-ede7b48e-e5b4-41a7-8a04-a648313fb3b1.png)
